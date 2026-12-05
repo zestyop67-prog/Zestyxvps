@@ -1,0 +1,33 @@
+# --- Web Framework & Bot ---
+Flask==3.0.0
+flask_cors
+gunicorn
+python-telegram-bot==20.7
+pyTelegramBotAPI
+aiogram
+
+# --- Network & HTTP Clients ---
+requests
+httpx
+aiohttp
+urllib3
+pyngrok
+
+# --- TikTok/Browser Automation ---
+selenium==4.29.0
+webdriver-manager
+undetected-chromedriver
+
+# --- Security & Auth (TikTok Cookies/API) ---
+PyJWT
+pycryptodome
+
+# --- Utilities & Logging ---
+loguru
+colorama
+psutil
+pytz
+cachetools
+protobuf
+protobuf-decoder
+google_play_scraper
