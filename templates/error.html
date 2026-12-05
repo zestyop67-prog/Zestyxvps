@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ site_title }} - Error</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: {{ colors.primary }};
+            --bg: {{ colors.background }};
+            --card-bg: {{ colors.card_bg }};
+            --text: #ffffff;
+            --danger: {{ colors.danger }};
+        }
+        body { 
+            background-color: var(--bg); 
+            color: var(--text); 
+            font-family: 'Courier New', monospace;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card-bg { 
+            background: var(--card-bg); 
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 0 0 30px rgba(255,0,0,0.1);
+        }
+        .error-icon {
+            color: var(--danger);
+            font-size: 64px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card-bg rounded-2xl p-8 max-w-md w-full text-center">
+        <i class="fas fa-exclamation-triangle error-icon mb-4"></i>
+        <h1 class="text-2xl font-bold mb-2" style="color: var(--danger);">Error</h1>
+        <p class="text-sm opacity-70 mb-6">{{ error }}</p>
+        
+        <div class="flex flex-col gap-3">
+            <a href="/app" class="py-2 rounded-lg transition" style="background: rgba(0,0,0,0.3); color: var(--primary); border: 1px solid var(--primary);">
+                <i class="fas fa-list mr-2"></i> View Running Apps
+            </a>
+            <a href="/" class="py-2 rounded-lg transition" style="background: rgba(0,0,0,0.3); color: #ffffff; border: 1px solid rgba(255,255,255,0.2);">
+                <i class="fas fa-home mr-2"></i> Go to Dashboard
+            </a>
+        </div>
+    </div>
+</body>
+</html>
